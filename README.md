@@ -3,45 +3,20 @@ Building Your Cybersecurity Home Lab Using Red Hat Enterprise Linux (RHEL)
 We'll rebuild the lab around the architecture we previously established: Red Hat Enterprise Linux as your primary operating system, with Kali Linux and Parrot Security running as virtual machines.
 
 The goal is to create a professional cybersecurity environment where you can practice Linux administration, networking, penetration testing, vulnerability assessment, security monitoring, and incident response.
-1. Your computer specifications
 
-
-Dell Latitude 7230
-Suitable for this lab
-Your existing hardware
-
-
-Component	Specification
-Processor	Intel Core i7-1255U
-RAM	32 GB
-Storage	1 TB SSD
-Current OS	Windows 11
-Planned OS	Red Hat Enterprise Linux
-Your 32 GB of RAM and 1 TB SSD give you a good foundation for running multiple cybersecurity virtual machines.
-2. Planned lab architecture
-Dell Latitude 7230
-
-Physical computer
 
 Red Hat Enterprise Linux 10
-Primary operating system / Host
+As the Primary operating system / Host
 
-Linux administration • Virtualization • Security monitoring
+The Primary benefits are Linux administration • Virtualization • Security monitoring
 
 KVM / QEMU / libvirt
 
-
-
 Kali Linux
-
 Penetration testing
 Virtual machine 1
 
-
-
-
 Parrot Security
-
 Security testing
 Virtual machine 2
 
@@ -54,10 +29,10 @@ Why this architecture?
 - Parrot provides another security-testing environment.
 - KVM/QEMU provides virtualization directly within Linux.
 This also gives you experience with enterprise Linux technologies rather than relying exclusively on security-focused distributions.
-3. Prepare your Dell Latitude 7230
+3. Prepare your Computer
 Before installing RHEL, check your computer's firmware settings.
 Step 1: Enter BIOS/UEFI
-1. Shut down the Dell.
+1. Shut down the computer
 2. Power it on and repeatedly press F2.
 3. Locate the virtualization settings.
 4. Confirm that Intel Virtualization Technology (VT-x) is enabled.
@@ -87,18 +62,8 @@ maketecheasier.com
 Important: Creating the bootable USB erases the USB drive.
 4. Install Red Hat Enterprise Linux
 
-
-
-
-8
-
-
-
-
-
-
 1. Insert your bootable USB.
-2. Restart the Dell.
+2. Restart the Computer
 3. Press F12 to open the boot menu.
 4. Select your USB device.
 5. Choose Install Red Hat Enterprise Linux.
